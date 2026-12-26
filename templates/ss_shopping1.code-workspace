@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../../../ss_shopping1"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../static"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "templates"
+	}
+}

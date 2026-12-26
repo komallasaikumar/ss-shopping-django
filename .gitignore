@@ -1,0 +1,6 @@
+ss_shopping_Django/venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.env
+*.sqlite3

@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SS Shopping - Contact</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='script.css') }}">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- ================= HEADER ================= -->
+
+    <section id="header">
+
+        <a href="/">
+            <img src="{{ url_for('static', filename='pic/ss Logo.png') }}"
+                 class="logo"
+                 alt="SS Shopping Logo"
+                 width="100"
+                 height="100">
+        </a>
+
+
+        <div>
+
+            <ul id="navbar">
+
+                <li>
+                    <a href="/">Home</a>
+                </li>
+
+                <li>
+                    <a href="/shop">Shop</a>
+                </li>
+
+                <li>
+                    <a href="/blog">Blog</a>
+                </li>
+
+                <li>
+                    <a href="/about">About</a>
+                </li>
+
+                <li>
+                    <a class="active" href="/contact">Contact</a>
+                </li>
+
+                <li>
+                    <a id="lgshop" href="/cart">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </li>
+
+                <a href="#" id="close">
+                    <i class="fas fa-times"></i>
+                </a>
+
+            </ul>
+
+
+            <!-- Mobile Menu -->
+
+            <div id="mobile">
+
+                <a href="/cart">
+                    <i class="fas fa-shopping-cart"></i>
+                </a>
+
+                <i id="bar"
+                   class="fas fa-outdent">
+                </i>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= PAGE HEADER ================= -->
+
+    <section id="page-header" class="contact-page">
+
+        <h2>#Let's_talk</h2>
+
+        <p>
+            LEAVE A MESSAGE. We love to hear from you!
+        </p>
+
+    </section>
+
+
+
+    <!-- ================= CONTACT DETAILS ================= -->
+
+    <section id="contact-details" class="section-p1">
+
+
+        <!-- Contact Details -->
+
+        <div class="details">
+
+            <span>GET IN TOUCH</span>
+
+            <h3>
+                Visit one of our locations or contact us today.
+            </h3>
+
+            <h3>
+                Head Office
+            </h3>
+
+
+            <div>
+
+                <li>
+
+                    <i class="fal fa-map"></i>
+
+                    <p>
+                        56 Vanasthalipuram,
+                        Hyderabad, Telangana
+                    </p>
+
+                </li>
+
+
+                <li>
+
+                    <i class="fal fa-envelope"></i>
+
+                    <p>
+                        contact@gmail.com
+                    </p>
+
+                </li>
+
+
+                <li>
+
+                    <i class="fal fa-clock"></i>
+
+                    <p>
+                        Monday to Saturday:
+                        9:00 AM to 6:00 PM
+                    </p>
+
+                </li>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================= GOOGLE MAP ================= -->
+
+        <div class="map">
+
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d32771.390102280304!2d78.55322003656443!3d17.326092447220994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcba1f9d7af434b%3A0xba06876a217693a0!2sVanasthalipuram%2C%20Telangana!5e1!3m2!1sen!2sin!4v1790499174690!5m2!1sen!2sin"
+                width="600"
+                height="450"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= NEWSLETTER ================= -->
+
+    <section id="newsletter"
+             class="section-p1 section-m1">
+
+
+        <div class="newtext">
+
+            <h4>
+                Sign Up For New Offers
+            </h4>
+
+            <p>
+                Get E-mail updates about our latest shop and
+                <span>special offers.</span>
+            </p>
+
+        </div>
+
+
+        <form class="form" id="newsletterForm">
+
+              <input  type="email"
+                      id="newsletterEmail"
+                      placeholder="Your email address"
+                      required>
+
+                <button type="submit">
+                   Sign Up
+                 </button>
+
+        </form>
+
+    </section>
+
+
+
+    <!-- ================= CONTACT FORM ================= -->
+
+    <section class="section-p1">
+
+        <h2>
+            Send Us A Message
+        </h2>
+
+
+        <form id="contactForm">
+
+
+            <!-- Name -->
+
+            <input
+                type="text"
+                id="contact-name"
+                placeholder="Your Name"
+                required
+            >
+
+
+            <!-- Email -->
+
+            <input
+                type="email"
+                id="contact-email"
+                placeholder="Your Email"
+                required
+            >
+
+
+            <!-- Subject -->
+
+            <input
+                type="text"
+                id="contact-subject"
+                placeholder="Subject"
+            >
+
+
+            <!-- Message -->
+
+            <textarea
+                id="contact-message"
+                placeholder="Your Message"
+                required
+            ></textarea>
+
+
+            <!-- Submit -->
+
+            <button
+                type="submit"
+                class="normal">
+
+                Send Message
+
+            </button>
+
+
+        </form>
+
+    </section>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="section-p1">
+
+
+        <!-- CONTACT COLUMN -->
+
+        <div class="col">
+
+            <img
+                class="logo"
+                src="{{ url_for('static', filename='pic/ss Logo.png') }}"
+                alt="SS Shopping Logo"
+                width="70"
+            >
+
+
+            <h4>
+                Contact
+            </h4>
+
+
+            <p>
+                <strong>Address:</strong>
+                566 Wellington Road,
+                Street 34, San Francisco
+            </p>
+
+
+            <p>
+                <strong>Hours:</strong>
+                10:00 - 18:00, Mon-Sat
+            </p>
+
+
+            <h4>
+                Follow
+            </h4>
+
+
+            <div class="icon">
+
+                <i class="fab fa-facebook-f"></i>
+
+                <i class="fab fa-twitter"></i>
+
+                <i class="fab fa-instagram"></i>
+
+                <i class="fab fa-pinterest-p"></i>
+
+                <i class="fab fa-youtube"></i>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ABOUT COLUMN -->
+
+        <div class="col">
+
+            <h4>
+                About
+            </h4>
+
+
+            <a href="/about">
+                About Us
+            </a>
+
+
+            <a href="#">
+                Delivery Information
+            </a>
+
+
+            <a href="#">
+                Privacy Policy
+            </a>
+
+
+            <a href="#">
+                Terms and Conditions
+            </a>
+
+
+            <a href="/contact">
+                Contact Us
+            </a>
+
+        </div>
+
+
+
+        <!-- MY ACCOUNT COLUMN -->
+
+        <div class="col">
+
+            <h4>
+                My Account
+            </h4>
+
+
+            <a href="#">
+                Sign In
+            </a>
+
+
+            <a href="/cart">
+                View Cart
+            </a>
+
+
+            <a href="#">
+                My Wishlist
+            </a>
+
+
+            <a href="#">
+                Track My Order
+            </a>
+
+
+            <a href="#">
+                Help
+            </a>
+
+        </div>
+
+
+
+        <!-- INSTALL APP COLUMN -->
+
+        <div class="col install">
+
+            <h4>
+                Install App
+            </h4>
+
+
+            <p>
+                From App Store or Google Play
+            </p>
+
+
+            <div class="apps">
+
+                <!-- App store images can be added here -->
+
+            </div>
+
+
+            <p>
+                Secured Payment Gateways
+            </p>
+
+        </div>
+
+
+    </footer>
+
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+    #======================contact form ===============
+<script>
+
+document.getElementById("contactForm").addEventListener("submit", async function(event) {
+
+    event.preventDefault();
+
+    const name = document.getElementById("contact-name").value;
+    const email = document.getElementById("contact-email").value;
+    const subject = document.getElementById("contact-subject").value;
+    const message = document.getElementById("contact-message").value;
+
+
+    try {
+
+        const response = await fetch("/api/contact", {
+
+            method: "POST",
+
+            headers: {
+                "Content-Type": "application/json"
+            },
+
+            body: JSON.stringify({
+
+                name: name,
+                email: email,
+                subject: subject,
+                message: message
+
+            })
+
+        });
+
+
+        const result = await response.json();
+
+
+        if (response.ok) {
+
+            alert(result.message);
+
+            document.getElementById("contactForm").reset();
+
+        } else {
+
+            alert("Something went wrong.");
+
+        }
+
+
+    } catch (error) {
+
+        console.error("Error:", error);
+
+        alert("Unable to send message.");
+
+    }
+
+});
+
+
+</script>
+
+<!-- ================= NEWSLETTER ================= -->
+
+<script>
+
+document.getElementById("newsletterForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const email = document.getElementById("newsletterEmail").value;
+
+    subscribeNewsletter(email);
+
+});
+
+</script>
+
+
+
+</body>
+</html>

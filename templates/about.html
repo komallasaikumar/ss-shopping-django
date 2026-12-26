@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SS Shopping - About</title>
+
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='script.css') }}">
+
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- ================= HEADER ================= -->
+
+    <section id="header">
+
+        <a href="/">
+            <img
+                src="{{ url_for('static', filename='pic/ss Logo.png') }}"
+                class="logo"
+                alt="SS Shopping Logo"
+                width="100"
+                height="100">
+        </a>
+
+
+        <div>
+
+            <ul id="navbar">
+
+
+                <!-- HOME -->
+
+                <li>
+                    <a href="/">
+                        Home
+                    </a>
+                </li>
+
+
+                <!-- SHOP -->
+
+                <li>
+                    <a href="/shop">
+                        Shop
+                    </a>
+                </li>
+
+
+                <!-- BLOG -->
+
+                <li>
+                    <a href="/blog">
+                        Blog
+                    </a>
+                </li>
+
+
+                <!-- ABOUT -->
+
+                <li>
+                    <a class="active" href="/about">
+                        About
+                    </a>
+                </li>
+
+
+                <!-- CONTACT -->
+
+                <li>
+                    <a href="/contact">
+                        Contact
+                    </a>
+                </li>
+
+
+                <!-- CART -->
+
+                <li>
+                    <a id="lgshop" href="/cart">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </li>
+
+
+                <!-- CLOSE BUTTON -->
+
+                <a href="#" id="close">
+                    <i class="fas fa-times"></i>
+                </a>
+
+            </ul>
+
+
+            <!-- MOBILE MENU -->
+
+            <div id="mobile">
+
+                <a href="/cart">
+                    <i class="fas fa-shopping-cart"></i>
+                </a>
+
+
+                <i id="bar"
+                   class="fas fa-outdent">
+                </i>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= PAGE HEADER ================= -->
+
+    <section id="page-header"
+             class="about-page">
+
+
+        <h2>
+            #Know Us
+        </h2>
+
+
+        <p>
+            Learn more about SS Shopping
+        </p>
+
+
+    </section>
+
+
+
+    <!-- ================= ABOUT SECTION ================= -->
+
+    <section id="about-head"
+             class="section-p1">
+
+
+        <!-- ABOUT IMAGE -->
+
+        <img
+            src="{{ url_for('static', filename='pic/img w22.png') }}"
+            alt="About SS Shopping">
+
+
+        <!-- ABOUT CONTENT -->
+
+        <div>
+
+
+            <h2>
+                WHO WE ARE?
+            </h2>
+
+
+            <p>
+
+                Welcome to <strong>SS Shopping</strong>,
+                your trusted online destination for fashion,
+                style, and everyday essentials.
+
+                We are committed to providing quality products
+                at affordable prices while making your shopping
+                experience simple, convenient, and enjoyable.
+
+                From the latest fashion trends to everyday
+                essentials, we offer a wide range of products
+                to suit your needs and preferences.
+
+                We focus on quality, customer satisfaction,
+                easy shopping, secure ordering, and reliable
+                delivery.
+
+                Our goal is to make online shopping comfortable
+                and enjoyable for every customer.
+
+                Thank you for choosing SS Shopping,
+                and we hope you enjoy shopping with us!
+
+            </p>
+
+
+            <!-- DESCRIPTION -->
+
+            <abbr title="">
+
+                Welcome to SS Shopping –
+                Your One-Stop Destination for Quality Fashion
+                and Everyday Essentials.
+
+            </abbr>
+
+
+            <br>
+            <br>
+
+
+            <!-- MOVING TEXT -->
+
+            <marquee
+                bgcolor="#ccc"
+                loop="-1"
+                scrollamount="5"
+                width="100%">
+
+                Welcome to SS Shopping –
+                Your One-Stop Destination for Quality Fashion
+                and Everyday Essentials.
+
+            </marquee>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= FEATURES ================= -->
+
+    <section id="feature"
+             class="section-p1">
+
+
+        <!-- FEATURE 1 -->
+
+        <div class="fe-box">
+
+            <img
+                src="{{ url_for('static', filename='pic/head6.jpeg') }}"
+                alt="Free Shipping">
+
+            <h4>
+                Free Shipping
+            </h4>
+
+        </div>
+
+
+
+        <!-- FEATURE 2 -->
+
+        <div class="fe-box">
+
+            <img
+                src="{{ url_for('static', filename='pic/head1.jpeg') }}"
+                alt="Easy Shopping"
+                width="100"
+                height="100">
+
+            <h4>
+                Easy Shopping
+            </h4>
+
+        </div>
+
+
+
+        <!-- FEATURE 3 -->
+
+        <div class="fe-box">
+
+            <img
+                src="{{ url_for('static', filename='pic/head2.jpeg') }}"
+                alt="Online Shopping"
+                width="100"
+                height="100">
+
+            <h4>
+                Online Shopping
+            </h4>
+
+        </div>
+
+
+
+        <!-- FEATURE 4 -->
+
+        <div class="fe-box">
+
+            <img
+                src="{{ url_for('static', filename='pic/head3.jpeg') }}"
+                alt="Quality Products">
+
+            <h4>
+                Quality Products
+            </h4>
+
+        </div>
+
+
+
+        <!-- FEATURE 5 -->
+
+        <div class="fe-box">
+
+            <img
+                src="{{ url_for('static', filename='pic/head4.jpeg') }}"
+                alt="Secure Payment"
+                width="100"
+                height="100">
+
+            <h4>
+                Secure Payment
+            </h4>
+
+        </div>
+
+
+
+        <!-- FEATURE 6 -->
+
+        <div class="fe-box">
+
+            <img
+                src="{{ url_for('static', filename='pic/head5.jpeg') }}"
+                alt="24/7 Support"
+                height="100"
+                width="100">
+
+            <h4>
+                Customer Support
+            </h4>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= NEWSLETTER ================= -->
+
+    <section id="newsletter"
+             class="section-p1 section-m1">
+
+
+        <div class="newtext">
+
+            <h4>
+                Sign Up For New Offers
+            </h4>
+
+
+            <p>
+
+                Get E-mail updates about our latest shop and
+
+                <span>
+                    special offers.
+                </span>
+
+            </p>
+
+        </div>
+
+
+
+        <form class="form" id="newsletterForm">
+
+            <input
+                   type="email"
+            id="newsletterEmail"
+            placeholder="Your email address"
+            required
+            >
+
+
+            <button>
+                Sign Up
+            </button>
+
+        </form>
+
+    </section>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="section-p1">
+
+
+        <!-- CONTACT COLUMN -->
+
+        <div class="col">
+
+
+            <img
+                class="logo"
+                src="{{ url_for('static', filename='pic/ss Logo.png') }}"
+                alt="SS Shopping Logo"
+                width="70">
+
+
+            <h4>
+                Contact
+            </h4>
+
+
+            <p>
+                <strong>Address:</strong>
+                566 Wellington Road,
+                Street 34, San Francisco
+            </p>
+
+
+            <p>
+                <strong>Hours:</strong>
+                10:00 - 18:00, Mon-Sat
+            </p>
+
+
+            <h4>
+                Follow
+            </h4>
+
+
+            <div class="icon">
+
+                <i class="fab fa-facebook-f"></i>
+
+                <i class="fab fa-twitter"></i>
+
+                <i class="fab fa-instagram"></i>
+
+                <i class="fab fa-pinterest-p"></i>
+
+                <i class="fab fa-youtube"></i>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ABOUT COLUMN -->
+
+        <div class="col">
+
+            <h4>
+                About
+            </h4>
+
+
+            <a href="/about">
+                About Us
+            </a>
+
+
+            <a href="#">
+                Delivery Information
+            </a>
+
+
+            <a href="#">
+                Privacy Policy
+            </a>
+
+
+            <a href="#">
+                Terms and Conditions
+            </a>
+
+
+            <a href="/contact">
+                Contact Us
+            </a>
+
+        </div>
+
+
+
+        <!-- MY ACCOUNT COLUMN -->
+
+        <div class="col">
+
+            <h4>
+                My Account
+            </h4>
+
+
+            <a href="#">
+                Sign In
+            </a>
+
+
+            <a href="/cart">
+                View Cart
+            </a>
+
+
+            <a href="#">
+                My Wishlist
+            </a>
+
+
+            <a href="#">
+                Track My Order
+            </a>
+
+
+            <a href="#">
+                Help
+            </a>
+
+        </div>
+
+
+
+        <!-- INSTALL APP -->
+
+        <div class="col install">
+
+            <h4>
+                Install App
+            </h4>
+
+
+            <p>
+                From App Store or Google Play
+            </p>
+
+
+            <div class="apps">
+
+                <!-- App store images can be added later -->
+
+            </div>
+
+
+            <p>
+                Secured Payment Gateways
+            </p>
+
+        </div>
+
+
+    </footer>
+
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="{{ url_for('static', filename='script.js') }}">
+    </script>
+      <script>
+        document.getElementById("newsletterForm").addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+         const email = document.getElementById("newsletterEmail").value;
+
+         subscribeNewsletter(email);
+
+          });
+
+    </script>
+
+
+</body>
+
+</html>

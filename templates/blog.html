@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SS Shopping - Blog</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='script.css') }}">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- ================= HEADER ================= -->
+
+    <section id="header">
+
+        <a href="/">
+            <img src="{{ url_for('static', filename='pic/ss Logo.png') }}"
+                 class="logo"
+                 alt="SS Shopping Logo"
+                 width="100"
+                 height="100">
+        </a>
+
+
+        <div>
+
+            <ul id="navbar">
+
+                <li>
+                    <a href="/">Home</a>
+                </li>
+
+                <li>
+                    <a href="/shop">Shop</a>
+                </li>
+
+                <li>
+                    <a class="active" href="/blog">Blog</a>
+                </li>
+
+                <li>
+                    <a href="/about">About</a>
+                </li>
+
+                <li>
+                    <a href="/contact">Contact</a>
+                </li>
+
+                <li>
+                    <a id="lgshop" href="/cart">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </li>
+
+                <a href="#" id="close">
+                    <i class="fas fa-times"></i>
+                </a>
+
+            </ul>
+
+
+            <!-- Mobile Menu -->
+
+            <div id="mobile">
+
+                <a href="/cart">
+                    <i class="fas fa-shopping-cart"></i>
+                </a>
+
+                <i id="bar"
+                   class="fas fa-outdent">
+                </i>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= BLOG HEADER ================= -->
+
+    <section id="page-header" class="blog-page">
+
+        <h2>#readmore</h2>
+
+        <p>
+            Read all case studies about our products!
+        </p>
+
+    </section>
+
+
+
+    <!-- ================= BLOG ================= -->
+
+    <section id="blog">
+
+
+        <!-- BLOG 1 -->
+
+        <div class="blog-box1">
+
+            <div class="blog-img">
+
+                <img class="pic"
+                     src="{{ url_for('static', filename='pic/img b5.avif') }}"
+                     alt="Cotton T-Shirt">
+
+            </div>
+
+
+            <div class="blog-details">
+
+                <h4>
+                    The Cotton T-Shirt and Zip Up Hoodies
+                </h4>
+
+                <p>
+                    Kicksters mam braid godard coloring book.
+                    Raclette selfies.
+                </p>
+
+                <a href="#">
+                    COTTON READING
+                </a>
+
+            </div>
+
+            <h1>13/01</h1>
+
+        </div>
+
+
+
+        <!-- BLOG 2 -->
+
+        <div class="blog-box2">
+
+            <div class="blog-img">
+
+                <img class="pic"
+                     src="{{ url_for('static', filename='pic/img b7.avif') }}"
+                     alt="Modern Clothing">
+
+            </div>
+
+
+            <div class="blog-details">
+
+                <h4>
+                    The Cotton T-Shirt and Zip Up Hoodies
+                </h4>
+
+                <p>
+                    Kicksters mam braid godard coloring book.
+                    Raclette selfies.
+                </p>
+
+                <a href="#">
+                    COTTON READING
+                </a>
+
+            </div>
+
+            <h1>13/01</h1>
+
+        </div>
+
+
+
+        <!-- BLOG 3 -->
+
+        <div class="blog-box3">
+
+            <div class="blog-img">
+
+                <img class="pic"
+                     src="{{ url_for('static', filename='pic/img b5.avif') }}"
+                     alt="Fashion Collection">
+
+            </div>
+
+
+            <div class="blog-details">
+
+                <h4>
+                    The Cotton T-Shirt and Zip Up Hoodies
+                </h4>
+
+                <p>
+                    Kicksters mam braid godard coloring book.
+                    Raclette selfies.
+                </p>
+
+                <a href="#">
+                    COTTON READING
+                </a>
+
+            </div>
+
+            <h1>13/01</h1>
+
+        </div>
+
+
+
+        <!-- BLOG 4 -->
+
+        <div class="blog-box4">
+
+            <div class="blog-img">
+
+                <img class="pic"
+                     src="{{ url_for('static', filename='pic/img b7.avif') }}"
+                     alt="Fashion Blog">
+
+            </div>
+
+
+            <div class="blog-details">
+
+                <h4>
+                    The Cotton T-Shirt and Zip Up Hoodies
+                </h4>
+
+                <p>
+                    Kicksters mam braid godard coloring book.
+                    Raclette selfies.
+                </p>
+
+                <a href="#">
+                    COTTON READING
+                </a>
+
+            </div>
+
+            <h1>13/01</h1>
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- ================= PAGINATION ================= -->
+
+    <section id="pagination" class="section-p1">
+
+        <a href="#">1</a>
+
+        <a href="#">2</a>
+
+        <a href="#">
+            <i class="fas fa-long-arrow-alt-right"></i>
+        </a>
+
+    </section>
+
+
+
+    <!-- ================= NEWSLETTER ================= -->
+
+    <section id="newsletter"
+             class="section-p1 section-m1">
+
+
+        <div class="newtext">
+
+            <h4>
+                Sign Up For New Offers
+            </h4>
+
+            <p>
+                Get E-mail updates about our latest shop and
+                <span>special offers.</span>
+            </p>
+
+        </div>
+
+
+        <form class="form" id="newsletterForm">
+
+            <input  type="email"
+            id="newsletterEmail"
+            placeholder="Your email address"
+            required 
+            >
+
+            <button>
+                Sign Up
+            </button>
+
+        </form>
+
+    </section>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="section-p1">
+
+
+        <!-- CONTACT -->
+
+        <div class="col">
+
+            <img class="logo"
+                 src="{{ url_for('static', filename='pic/ss Logo.png') }}"
+                 alt="SS Shopping Logo"
+                 width="70">
+
+
+            <h4>Contact</h4>
+
+            <p>
+                <strong>Address:</strong>
+                566 Wellington Road, Street 34,
+                San Francisco
+            </p>
+
+            <p>
+                <strong>Hours:</strong>
+                10:00 - 18:00, Mon-Sat
+            </p>
+
+
+            <h4>Follow</h4>
+
+
+            <div class="icon">
+
+                <i class="fab fa-facebook-f"></i>
+
+                <i class="fab fa-twitter"></i>
+
+                <i class="fab fa-instagram"></i>
+
+                <i class="fab fa-pinterest-p"></i>
+
+                <i class="fab fa-youtube"></i>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ABOUT -->
+
+        <div class="col">
+
+            <h4>About</h4>
+
+            <a href="/about">
+                About Us
+            </a>
+
+            <a href="#">
+                Delivery Information
+            </a>
+
+            <a href="#">
+                Privacy Policy
+            </a>
+
+            <a href="#">
+                Terms and Conditions
+            </a>
+
+            <a href="/contact">
+                Contact Us
+            </a>
+
+        </div>
+
+
+
+        <!-- MY ACCOUNT -->
+
+        <div class="col">
+
+            <h4>My Account</h4>
+
+            <a href="#">
+                Sign In
+            </a>
+
+            <a href="/cart">
+                View Cart
+            </a>
+
+            <a href="#">
+                My Wishlist
+            </a>
+
+            <a href="#">
+                Track My Order
+            </a>
+
+            <a href="#">
+                Help
+            </a>
+
+        </div>
+
+
+
+        <!-- INSTALL APP -->
+
+        <div class="col install">
+
+            <h4>Install App</h4>
+
+            <p>
+                From App Store or Google Play
+            </p>
+
+            <div class="apps">
+
+                <!-- App store images can be added here -->
+
+            </div>
+
+            <p>
+                Secured Payment Gateways
+            </p>
+
+        </div>
+
+
+    </footer>
+
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <script>
+        document.getElementById("newsletterForm").addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+         const email = document.getElementById("newsletterEmail").value;
+
+         subscribeNewsletter(email);
+
+          });
+
+    </script>
+
+
+</body>
+
+</html>

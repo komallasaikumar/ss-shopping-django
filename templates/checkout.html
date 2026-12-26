@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>Checkout</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='script.css') }}"
+    >
+
+</head>
+
+<body>
+
+<section class="section-p1">
+
+    <h2>Checkout</h2>
+
+    <form id="checkoutForm">
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Full Name"
+            required
+        >
+
+        <br><br>
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Email"
+            required
+        >
+
+        <br><br>
+
+        <input
+            type="text"
+            id="phone"
+            placeholder="Phone"
+            required
+        >
+
+        <br><br>
+
+        <textarea
+            id="address"
+            placeholder="Delivery Address"
+            required
+        ></textarea>
+
+        <br><br>
+
+        <button
+            class="normal"
+            type="submit"
+        >
+            Place Order
+        </button>
+
+    </form>
+
+</section>
+
+
+<script>
+
+document.getElementById("checkoutForm").addEventListener("submit", async function(event) {
+
+    event.preventDefault();
+
+    console.log("Place Order button clicked");
+
+    const cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    if (cart.length === 0) {
+
+        alert("Your cart is empty!");
+
+        return;
+    }
+
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const phone = document.getElementById("phone").value;
+    const address = document.getElementById("address").value;
+
+    try {
+
+        const response = await fetch("/api/place-order", {
+
+            method: "POST",
+
+            headers: {
+                "Content-Type": "application/json"
+            },
+
+            body: JSON.stringify({
+
+                name: name,
+                email: email,
+                phone: phone,
+                address: address,
+                cart: cart
+
+            })
+
+        });
+
+        const result = await response.json();
+
+        console.log("Server response:", result);
+
+        if (response.ok) {
+
+            alert(
+                "Order placed successfully!\nOrder ID: "
+                + result.order_id
+            );
+
+            localStorage.removeItem("cart");
+
+            window.location.href = "/";
+
+        } else {
+
+            alert(
+                "Order failed: "
+                + result.error
+            );
+
+        }
+
+    } catch (error) {
+
+        console.error("Error:", error);
+
+        alert(
+            "Something went wrong while placing the order."
+        );
+
+    }
+
+});
+
+</script>
+
+</body>
+
+</html>
+
+
+
